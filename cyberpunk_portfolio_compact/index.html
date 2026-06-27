@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kayne Portfolio</title>
+
+    <!-- Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- Mobile menu button -->
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Light / Dark mode switch -->
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch theme">
+        <i class="fa-solid fa-moon"></i>
+        <span>Dark</span>
+    </button>
+
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <nav class="sidebar-nav">
+            <ul class="nav-links">
+                <li>
+                    <a href="#home" class="nav-link active">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Home</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#about" class="nav-link">
+                        <i class="fa-solid fa-user-astronaut"></i>
+                        <span>About</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#projects" class="nav-link">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#code" class="nav-link">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Code</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#contacts" class="nav-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contacts</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-panel">
+                <small>System Status</small>
+                <strong>Online</strong>
+            </div>
+
+            <div class="sidebar-panel">
+                <small>Local Time</small>
+                <strong id="liveTime">00:00:00</strong>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main page -->
+    <main class="main-content">
+
+        <!-- Home -->
+        <section id="home" class="hero section-full">
+            <div class="space-bg"></div>
+
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Hi, I’m Kayne —</p>
+
+                    <h1>
+                        <span>KAYNE</span>
+                        Exploring the future through technology.
+                    </h1>
+
+                    <p class="hero-text">
+                        I learn, create, and grow with innovation. I turn ideas into
+                        clean, functional, and intelligent digital experiences.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#contacts" class="btn btn-primary">
+                            Contact Me
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </a>
+
+                        <a href="data/uploads/Resume of Saragoza, Francis Angelo Z.pdf" download class="btn btn-secondary">
+                            Download Resume
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="orbit orbit-one"></div>
+                    <div class="orbit orbit-two"></div>
+
+                    <div class="portrait-card">
+                        <img src="data/uploads/photo_2026-05-27_00-50-23.png" alt="Kayne portrait">
+                    
+                        <i class="fa-solid fa-user-astronaut"></i>
+                        <h3>DEV MODE</h3>
+                    </div>
+
+                    <div class="floating-info info-one">
+                        <i class="fa-solid fa-globe"></i>
+                        <h3>Web Development</h3>
+                        <p>Building responsive and modern web applications.</p>
+                    </div>
+
+                    <div class="floating-info info-two">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Creative Coding</h3>
+                        <p>Creating interactive experiences through code.</p>
+                    </div>
+
+                    <div class="floating-info info-three">
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <h3>Innovation</h3>
+                        <p>Exploring new ideas and technologies.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-line"></div>
+
+                <div class="timeline-item">
+                    <span></span>
+                    <h3>2022</h3>
+                    <p>Started my foundation in coding and algorithms.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span></span>
+                    <h3>2023</h3>
+                    <p>Built hands-on projects and improved my skills.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span></span>
+                    <h3>2024</h3>
+                    <p>Explored advanced technologies and real problems.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span></span>
+                    <h3>2025</h3>
+                    <p>Applied my knowledge in a real-world setting.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span></span>
+                    <h3>2026</h3>
+                    <p>Continuing to grow my skills and mindset.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p>Profile Data</p>
+                <h2>About Me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="glass-card">
+                    <h3><i class="fa-solid fa-user"></i> Developer Profile</h3>
+                    <p>
+                        I am a recent Bachelor of Science in Computer Science graduate with experience
+                        in web development, software projects, and internship work. I enjoy creating
+                        systems that are useful, organized, and easy to use.
+                    </p>
+
+                    <div class="stats-grid">
+                        <div>
+                            <strong>4</strong>
+                            <span>Years Learning</span>
+                        </div>
+                        <div>
+                            <strong>6</strong>
+                            <span>Projects</span>
+                        </div>
+                        <div>
+                            <strong>0</strong>
+                            <span>Tech Areas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card education-card">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                    <h4>Bachelor of Science in Computer Science</h4>
+                    <p>National University Laguna</p>
+                    <div class="education-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card skills-card">
+                <h3><i class="fa-solid fa-microchip"></i> Skills Matrix</h3>
+
+                <div class="skills-grid">
+                    <div class="skill-row">
+                        <h4>Frontend</h4>
+                        <div>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h4>Backend</h4>
+                        <div>
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>Node.js</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h4>Database</h4>
+                        <div>
+                            <span>MySQL</span>
+                            <span>SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h4>Tools</h4>
+                        <div>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-row">
+                        <h4>Other</h4>
+                        <div>
+                            <span>UI Design</span>
+                            <span>Problem Solving</span>
+                            <span>Documentation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="experience-area">
+                <h3 class="sub-title">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Experience & Projects
+                </h3>
+
+                <div class="experience-grid">
+                    <article class="mini-card">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <h4>Online Ordering System</h4>
+                        <p>An online ordering system for a BBQ restaurant.</p>
+                    </article>
+
+                    <article class="mini-card">
+                        <i class="fa-solid fa-book-open"></i>
+                        <h4>Online Library</h4>
+                        <p>A digital library system for books and records.</p>
+                    </article>
+
+                    <article class="mini-card">
+                        <i class="fa-solid fa-house-signal"></i>
+                        <h4>Renting System</h4>
+                        <p>A rental management system for users and transactions.</p>
+                    </article>
+
+                    <article class="mini-card">
+                        <i class="fa-solid fa-wave-square"></i>
+                        <h4>Guitar Audio Separation</h4>
+                        <p>A system designed to separate guitar audio from tracks.</p>
+                    </article>
+
+                    <article class="mini-card">
+                        <i class="fa-solid fa-building"></i>
+                        <h4>Internship</h4>
+                        <p>National Youth Commission, IT Department Intern.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p>Project Archive</p>
+                <h2>Projects</h2>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-image ordering-bg">
+                        <i class="fa-solid fa-burger"></i>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Online Ordering System</h3>
+                        <p><strong>Technology Used:</strong> HTML, CSS, JavaScript</p>
+
+                        <h4>Features</h4>
+                        <ul>
+                            <li>Product/menu display</li>
+                            <li>Add to cart functionality</li>
+                            <li>Order summary section</li>
+                            <li>Quantity update and price calculation</li>
+                            <li>Responsive user interface</li>
+                            <li>Simple ordering flow</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image library-bg">
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Online Library System</h3>
+                        <p><strong>Technology Used:</strong> HTML, CSS, JavaScript</p>
+
+                        <h4>Features</h4>
+                        <ul>
+                            <li>Book listing and display</li>
+                            <li>Search and filter books</li>
+                            <li>Book details section</li>
+                            <li>Borrow/return simulation</li>
+                            <li>User-friendly interface</li>
+                            <li>Organized category layout</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image renting-bg">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Online Renting System</h3>
+                        <p><strong>Technology Used:</strong> Laravel, PHP, MySQL, HTML, CSS, JavaScript</p>
+
+                        <h4>Features</h4>
+                        <ul>
+                            <li>Item/property listing</li>
+                            <li>Rental request system</li>
+                            <li>User and admin management</li>
+                            <li>Booking or reservation process</li>
+                            <li>Availability tracking</li>
+                            <li>CRUD functions for rentals</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image audio-bg">
+                        <i class="fa-solid fa-guitar"></i>
+                    </div>
+
+                    <div class="project-content">
+                        <h3>Guitar Audio Separation System</h3>
+                        <p><strong>Technology Used:</strong> HTML, CSS, JavaScript, Flask, Python</p>
+
+                        <h4>Features</h4>
+                        <ul>
+                            <li>Audio file upload</li>
+                            <li>Guitar audio separation processing</li>
+                            <li>Separated audio output preview</li>
+                            <li>Downloadable audio result</li>
+                            <li>Flask-based backend processing</li>
+                            <li>Python audio processing integration</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Code -->
+        <section id="code" class="section">
+            <div class="section-heading">
+                <p>Repository Zone</p>
+                <h2>Code</h2>
+            </div>
+
+            <p class="code-intro">
+                Here are some sample coding works, repositories, and technical experiments that can be updated later.
+            </p>
+
+            <div class="code-grid">
+                <article class="code-card">
+                    <i class="fa-solid fa-window-restore"></i>
+                    <h3>Portfolio UI Components</h3>
+                    <p class="code-type">Frontend Code</p>
+                    <p>Reusable HTML, CSS, and JavaScript components for modern portfolio websites.</p>
+
+                    <div class="tag-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#">View Code <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="code-card">
+                    <i class="fa-solid fa-list-check"></i>
+                    <h3>Task Management System</h3>
+                    <p class="code-type">Web Application</p>
+                    <p>A simple task management project with creation, editing, and status tracking.</p>
+
+                    <div class="tag-list">
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                        <span>Laravel</span>
+                    </div>
+
+                    <a href="#">View Code <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="code-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Student Record Dashboard</h3>
+                    <p class="code-type">Dashboard System</p>
+                    <p>A dashboard interface for managing student records and displaying summaries.</p>
+
+                    <div class="tag-list">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>SQL</span>
+                    </div>
+
+                    <a href="#">View Code <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+
+                <article class="code-card">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <h3>Audio Processing Script</h3>
+                    <p class="code-type">Python Experiment</p>
+                    <p>A Python-based experiment for handling audio files and processing outputs.</p>
+
+                    <div class="tag-list">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <a href="#">View Code <i class="fa-solid fa-arrow-right"></i></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contacts -->
+        <section id="contacts" class="section">
+            <div class="section-heading">
+                <p>Transmission Portal</p>
+                <h2>Contacts</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="glass-card contact-info">
+                    <h3>Get in Touch</h3>
+
+                    <p>
+                        <i class="fa-solid fa-envelope"></i>
+                        <strong>Email:</strong>
+                        <a href="mailto:frncs.srgz@gmail.com">frncs.srgz@gmail.com</a>
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-phone"></i>
+                        <strong>Number:</strong>
+                        <a href="tel:09851214132">985 1214132</a>
+                    </p>
+
+                    <div class="social-links">
+                        <a href="#" target="_blank" title="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" target="_blank" title="Seemsol">
+                            <i class="fa-solid fa-globe"></i>
+                        </a>
+                        <a href="#" target="_blank" title="JobStreet">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </a>
+                        <a href="#" target="_blank" title="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" target="_blank" title="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" target="_blank" title="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <form
+                    class="contact-form"
+                    id="contactForm"
+                    action="https://formsubmit.co/frncs.srgz@gmail.com"
+                    method="POST"
+                >
+                    <input type="hidden" name="_subject" value="New Portfolio Contact Message" />
+                    <input type="hidden" name="_captcha" value="false" />
+                    <input type="hidden" name="_template" value="table" />
+
+                    <div class="form-row">
+                        <input type="text" name="name" id="name" placeholder="Your Name" required />
+                        <input type="email" name="email" id="email" placeholder="Your Email" required />
+                    </div>
+
+                    <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+
+                    <button type="submit">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>Built with <span>❤</span> and code</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
